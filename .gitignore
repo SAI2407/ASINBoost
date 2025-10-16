@@ -1,0 +1,35 @@
+.env
+.env.local
+
+# Node
+node_modules/
+**/node_modules/
+
+# Build outputs
+frontend/build/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Database files
+*.sqlite
+
+# Misc
+coverage/
+coverage-final.json
+*.log
+
+# Ignore local env for frontend
+frontend/.env.local
+backend/.env.local
